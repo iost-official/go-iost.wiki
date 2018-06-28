@@ -6,7 +6,7 @@
 ## Build
 Get this repo:
 ```
-git clone git@github.com:iost-official/Go-IOS-Protocol.git
+git clone https://github.com/iost-official/Go-IOS-Protocol.git
 ```
 Build iserver:
 ```
@@ -30,6 +30,30 @@ We provides a wallet tool to send transaction and deploy contract. You can check
 ```
 
 # Run yourself private network by docker
+
+## Modify Args
+In `account/account.go`, change boot-up node as below
+```
+var (
+	MainAccount    Account
+	//GenesisAccount = map[string]float64{
+	//	"2BibFrAhc57FAd3sDJFbPqjwskBJb5zPDtecPWVRJ1jxT": 3400000000,
+	//	"tUFikMypfNGxuJcNbfreh8LM893kAQVNTktVQRsFYuEU":  3200000000,
+	//	"s1oUQNTcRKL7uqJ1aRqUMzkAkgqJdsBB7uW9xrTd85qB":  3100000000,
+	//	"22zr9ows3qndmAjnkiPFex26taATEaEfjGkatVCr5akSU": 3000000000,
+	//	"wSKjLjqWbhH2LcJFwTW9Nfq9XPdhb4pw9KCM7QGtemZG":  2900000000,
+	//	"oh7VBi17aQvG647cTfhhoRGby3tH55o3Qv7YHWD5q8XU":  2800000000,
+	//	"28mKnLHaVvc1YRKc9CWpZxCpo2gLVCY3RL5nC9WbARRym": 2600000000,
+	//}
+	// //local net
+	GenesisAccount = map[string]float64{
+		"iWgLQj3VTPN4dZnomuJMMCggv22LFw4nAkA6bmrVsmCo":  13400000000,
+		"281pWKbjMYGWKf2QHXUKDy4rVULbF61WGCZoi4PiKhbEk": 13200000000,
+		"bj38rN9xdqBa4eiMi1vPjcUwdMyZmQhvYbVA6cnHyQCH":  13100000000,
+	}
+)
+```
+
 ## Build docker image
 Generate a docker image based on the current code. Note that the binary file in the build directory will be the centos system binary file.
 ```
