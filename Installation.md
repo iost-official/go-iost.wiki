@@ -6,7 +6,7 @@
 ## Build
 Get this repo:
 ```
-git clone github.com/iost-official/Go-IOS-Protocol
+git clone git@github.com:iost-official/Go-IOS-Protocol.git
 ```
 Build iserver:
 ```
