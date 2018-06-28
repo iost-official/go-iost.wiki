@@ -4,4 +4,4 @@ Welcome to the Go-IOS-Protocol wiki!
 
 [Smart Contract Handbook](https://github.com/iost-official/Go-IOS-Protocol/wiki/Smart-Contract-Handbook)
 
-[iwallet Handbook](https://github.com/iost-official/prototype/wiki/iwallet)
+[iwallet Handbook](https://github.com/iost-official/Go-IOS-Protocol/wiki/iwallet)
