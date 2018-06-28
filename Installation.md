@@ -6,7 +6,7 @@
 ## Build
 Get this repo:
 ```
-go get github.com/iost-official/Go-IOS-Protocol
+git clone github.com/iost-official/Go-IOS-Protocol
 ```
 Build iserver:
 ```
@@ -24,7 +24,7 @@ Modify the `listener-addr` field of `iserver/iserver.yml` to the current server 
 ```
 
 # Run wallet
-We provides a wallet tool to send transaction and deploy contract. You can check the help by running the following command. The detailed document please check [Iwallet](https://github.com/iost-official/prototype/wiki/Iwallet)
+We provides a wallet tool to send transaction and deploy contract. You can check the help by running the following command. The detailed document please check [Iwallet](https://github.com/iost-official/Go-IOS-Protocol/wiki/Iwallet)
 ```
 ./build/iwallet -h
 ```
