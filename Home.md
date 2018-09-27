@@ -1,7 +1,7 @@
-Welcome to the Go-IOS-Protocol wiki!
+Welcome to the go-iost wiki!
 # Index
-[Docker Installation](https://github.com/iost-official/Go-IOS-Protocol/wiki/Docker-Installation)
+[Docker Installation](https://github.com/iost-official/go-iost/wiki/Docker-Installation)
 
-[Smart Contract Handbook](https://github.com/iost-official/Go-IOS-Protocol/wiki/Smart-Contract-Handbook)
+[Smart Contract Handbook](https://github.com/iost-official/go-iost/wiki/Smart-Contract-Handbook)
 
-[iwallet Handbook](https://github.com/iost-official/Go-IOS-Protocol/wiki/iwallet)
+[iwallet Handbook](https://github.com/iost-official/go-iost/wiki/iwallet)
